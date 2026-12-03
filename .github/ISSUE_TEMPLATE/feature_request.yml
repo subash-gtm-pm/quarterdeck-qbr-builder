@@ -1,0 +1,30 @@
+name: Feature request
+description: A change that still traces every new number to a metric record.
+title: "[feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: The CSM problem
+      description: What does someone do by hand today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: If this adds a number to a slide, name the source field or the formula.
+    validations:
+      required: true
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Surface
+      options:
+        - CLI
+        - API
+        - Portal
+        - Deck
+        - Connectors
+        - Narrative

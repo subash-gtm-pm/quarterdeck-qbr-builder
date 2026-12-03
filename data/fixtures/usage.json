@@ -1,0 +1,217 @@
+{
+  "synthetic": true,
+  "source": "usage_api",
+  "disclaimer": "Pre-aggregated synthetic usage. Quarterdeck does not invent event counts.",
+  "accounts": {
+    "vesper-freight": {
+      "2026Q1": {
+        "licensed_seats": 80,
+        "active_users": 51,
+        "weekly_active_user_weeks": 520,
+        "provisioned_teams": 10,
+        "active_teams": 7,
+        "workflows_completed": 1800,
+        "deflected_tickets": 120,
+        "floorboard_active_users": 48,
+        "gauge_active_users": 30
+      },
+      "2026Q2": {
+        "licensed_seats": 80,
+        "active_users": 62,
+        "weekly_active_user_weeks": 728,
+        "provisioned_teams": 10,
+        "active_teams": 8,
+        "workflows_completed": 2400,
+        "deflected_tickets": 160,
+        "floorboard_active_users": 58,
+        "gauge_active_users": 40
+      },
+      "2026Q3": {
+        "licensed_seats": 120,
+        "active_users": 112,
+        "weekly_active_user_weeks": 1404,
+        "provisioned_teams": 14,
+        "active_teams": 13,
+        "workflows_completed": 4280,
+        "deflected_tickets": 310,
+        "floorboard_active_users": 104,
+        "gauge_active_users": 96
+      }
+    },
+    "marlow-health": {
+      "2026Q1": {
+        "licensed_seats": 80,
+        "active_users": 59,
+        "weekly_active_user_weeks": 676,
+        "provisioned_teams": 8,
+        "active_teams": 6,
+        "workflows_completed": 1550,
+        "deflected_tickets": 125,
+        "floorboard_active_users": 55,
+        "gauge_active_users": 36
+      },
+      "2026Q2": {
+        "licensed_seats": 80,
+        "active_users": 61,
+        "weekly_active_user_weeks": 702,
+        "provisioned_teams": 8,
+        "active_teams": 6,
+        "workflows_completed": 1620,
+        "deflected_tickets": 132,
+        "floorboard_active_users": 56,
+        "gauge_active_users": 38
+      },
+      "2026Q3": {
+        "licensed_seats": 80,
+        "active_users": 62,
+        "weekly_active_user_weeks": 728,
+        "provisioned_teams": 8,
+        "active_teams": 6,
+        "workflows_completed": 1680,
+        "deflected_tickets": 140,
+        "floorboard_active_users": 58,
+        "gauge_active_users": 40
+      }
+    },
+    "cinder-retail": {
+      "2026Q1": {
+        "licensed_seats": 200,
+        "active_users": 96,
+        "weekly_active_user_weeks": 1170,
+        "provisioned_teams": 22,
+        "active_teams": 14,
+        "workflows_completed": 1240,
+        "deflected_tickets": 90,
+        "floorboard_active_users": 70,
+        "gauge_active_users": 30
+      },
+      "2026Q2": {
+        "licensed_seats": 200,
+        "active_users": 81,
+        "weekly_active_user_weeks": 910,
+        "provisioned_teams": 22,
+        "active_teams": 12,
+        "workflows_completed": 980,
+        "deflected_tickets": 70,
+        "floorboard_active_users": 55,
+        "gauge_active_users": 20
+      },
+      "2026Q3": {
+        "licensed_seats": 200,
+        "active_users": 58,
+        "weekly_active_user_weeks": 624,
+        "provisioned_teams": 22,
+        "active_teams": 9,
+        "workflows_completed": 620,
+        "deflected_tickets": 36,
+        "floorboard_active_users": 40,
+        "gauge_active_users": 12
+      }
+    },
+    "pellucid-payments": {
+      "2026Q1": {
+        "licensed_seats": 220,
+        "active_users": 160,
+        "weekly_active_user_weeks": 1716,
+        "provisioned_teams": 16,
+        "active_teams": 13,
+        "workflows_completed": 4200,
+        "deflected_tickets": 300,
+        "floorboard_active_users": 140,
+        "gauge_active_users": 100
+      },
+      "2026Q2": {
+        "licensed_seats": 220,
+        "active_users": 176,
+        "weekly_active_user_weeks": 2002,
+        "provisioned_teams": 16,
+        "active_teams": 14,
+        "workflows_completed": 5400,
+        "deflected_tickets": 380,
+        "floorboard_active_users": 160,
+        "gauge_active_users": 130
+      },
+      "2026Q3": {
+        "licensed_seats": 260,
+        "active_users": 231,
+        "weekly_active_user_weeks": 2912,
+        "provisioned_teams": 18,
+        "active_teams": 17,
+        "workflows_completed": 8120,
+        "deflected_tickets": 540,
+        "floorboard_active_users": 210,
+        "gauge_active_users": 180
+      }
+    },
+    "hartwell-manufacturing": {
+      "2026Q1": {
+        "licensed_seats": 150,
+        "active_users": 104,
+        "weekly_active_user_weeks": 1365,
+        "provisioned_teams": 12,
+        "active_teams": 9,
+        "workflows_completed": 2700,
+        "deflected_tickets": 180,
+        "floorboard_active_users": 96,
+        "gauge_active_users": 18
+      },
+      "2026Q2": {
+        "licensed_seats": 150,
+        "active_users": 110,
+        "weekly_active_user_weeks": 1443,
+        "provisioned_teams": 12,
+        "active_teams": 10,
+        "workflows_completed": 2980,
+        "deflected_tickets": 200,
+        "floorboard_active_users": 102,
+        "gauge_active_users": 20
+      },
+      "2026Q3": {
+        "licensed_seats": 150,
+        "active_users": 114,
+        "weekly_active_user_weeks": 1482,
+        "provisioned_teams": 12,
+        "active_teams": 10,
+        "workflows_completed": 3100,
+        "deflected_tickets": 210,
+        "floorboard_active_users": 108,
+        "gauge_active_users": 22
+      }
+    },
+    "lowcountry-grocers": {
+      "2026Q1": {
+        "licensed_seats": 40,
+        "active_users": 16,
+        "weekly_active_user_weeks": 182,
+        "provisioned_teams": 6,
+        "active_teams": 3,
+        "workflows_completed": 280,
+        "deflected_tickets": 15,
+        "floorboard_active_users": 12,
+        "gauge_active_users": 4
+      },
+      "2026Q2": {
+        "licensed_seats": 40,
+        "active_users": 14,
+        "weekly_active_user_weeks": 156,
+        "provisioned_teams": 6,
+        "active_teams": 3,
+        "workflows_completed": 240,
+        "deflected_tickets": 12,
+        "floorboard_active_users": 11,
+        "gauge_active_users": 3
+      },
+      "2026Q3": {
+        "licensed_seats": 40,
+        "active_users": 11,
+        "weekly_active_user_weeks": 117,
+        "provisioned_teams": 6,
+        "active_teams": 2,
+        "workflows_completed": 180,
+        "deflected_tickets": 8,
+        "floorboard_active_users": 9,
+        "gauge_active_users": 3
+      }
+    }
+  }
+}

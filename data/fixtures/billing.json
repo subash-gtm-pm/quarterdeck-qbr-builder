@@ -1,0 +1,37 @@
+{
+  "synthetic": true,
+  "source": "crm_billing",
+  "disclaimer": "Synthetic contract snapshots. ARR is the annual contract value for that quarter.",
+  "accounts": {
+    "vesper-freight": {
+      "2026Q1": {"arr_usd": 156000, "expansion_pipeline_usd": 0, "discount_pct": 0.05, "billing_status": "current"},
+      "2026Q2": {"arr_usd": 156000, "expansion_pipeline_usd": 12000, "discount_pct": 0.05, "billing_status": "current"},
+      "2026Q3": {"arr_usd": 186000, "expansion_pipeline_usd": 48000, "discount_pct": 0.05, "billing_status": "current"}
+    },
+    "marlow-health": {
+      "2026Q1": {"arr_usd": 132000, "expansion_pipeline_usd": 0, "discount_pct": 0.0, "billing_status": "current"},
+      "2026Q2": {"arr_usd": 132000, "expansion_pipeline_usd": 0, "discount_pct": 0.0, "billing_status": "current"},
+      "2026Q3": {"arr_usd": 132000, "expansion_pipeline_usd": 8000, "discount_pct": 0.0, "billing_status": "current"}
+    },
+    "cinder-retail": {
+      "2026Q1": {"arr_usd": 240000, "expansion_pipeline_usd": 0, "discount_pct": 0.10, "billing_status": "current"},
+      "2026Q2": {"arr_usd": 240000, "expansion_pipeline_usd": 0, "discount_pct": 0.10, "billing_status": "current"},
+      "2026Q3": {"arr_usd": 240000, "expansion_pipeline_usd": 0, "discount_pct": 0.10, "billing_status": "current"}
+    },
+    "pellucid-payments": {
+      "2026Q1": {"arr_usd": 360000, "expansion_pipeline_usd": 0, "discount_pct": 0.08, "billing_status": "current"},
+      "2026Q2": {"arr_usd": 360000, "expansion_pipeline_usd": 25000, "discount_pct": 0.08, "billing_status": "current"},
+      "2026Q3": {"arr_usd": 410000, "expansion_pipeline_usd": 72000, "discount_pct": 0.08, "billing_status": "current"}
+    },
+    "hartwell-manufacturing": {
+      "2026Q1": {"arr_usd": 275000, "expansion_pipeline_usd": 0, "discount_pct": 0.05, "billing_status": "current"},
+      "2026Q2": {"arr_usd": 275000, "expansion_pipeline_usd": 0, "discount_pct": 0.05, "billing_status": "current"},
+      "2026Q3": {"arr_usd": 275000, "expansion_pipeline_usd": 40000, "discount_pct": 0.05, "billing_status": "current"}
+    },
+    "lowcountry-grocers": {
+      "2026Q1": {"arr_usd": 54000, "expansion_pipeline_usd": 0, "discount_pct": 0.0, "billing_status": "current"},
+      "2026Q2": {"arr_usd": 54000, "expansion_pipeline_usd": 0, "discount_pct": 0.0, "billing_status": "current"},
+      "2026Q3": {"arr_usd": 54000, "expansion_pipeline_usd": 0, "discount_pct": 0.0, "billing_status": "current"}
+    }
+  }
+}

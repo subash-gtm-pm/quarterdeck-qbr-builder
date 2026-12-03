@@ -1,0 +1,46 @@
+{
+  "synthetic": true,
+  "disclaimer": "Synthetic fixture for a fictional Bramble customer book. No real customers, contracts, or usage.",
+  "vendor_name": "Bramble",
+  "platform_name": "Bramble Ops Platform",
+  "modules": [
+    {
+      "id": "floorboard",
+      "name": "Floorboard",
+      "description": "Daily operating workflows: dispatch, checklists, and handoffs."
+    },
+    {
+      "id": "gauge",
+      "name": "Gauge",
+      "description": "Quality checks, audits, and exception review."
+    }
+  ],
+  "default_quarter": "2026Q3",
+  "weeks_in_quarter": 13,
+  "quarters": {
+    "2026Q1": {
+      "start": "2026-01-01",
+      "end": "2026-03-31",
+      "prior": null,
+      "label": "Q1 2026",
+      "short_label": "Q1",
+      "prepared_on": "2026-04-06"
+    },
+    "2026Q2": {
+      "start": "2026-04-01",
+      "end": "2026-06-30",
+      "prior": "2026Q1",
+      "label": "Q2 2026",
+      "short_label": "Q2",
+      "prepared_on": "2026-07-06"
+    },
+    "2026Q3": {
+      "start": "2026-07-01",
+      "end": "2026-09-30",
+      "prior": "2026Q2",
+      "label": "Q3 2026",
+      "short_label": "Q3",
+      "prepared_on": "2026-10-06"
+    }
+  }
+}

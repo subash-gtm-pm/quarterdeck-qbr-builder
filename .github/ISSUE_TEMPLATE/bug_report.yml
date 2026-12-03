@@ -1,0 +1,28 @@
+name: Bug report
+description: Something in Quarterdeck produced a wrong figure, a broken deck, or a crash.
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: Include the account id if it is one of the synthetic fixtures. Do not paste real customer data.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: input
+    id: command
+    attributes:
+      label: Command or request
+      placeholder: make demo
+  - type: textarea
+    id: logs
+    attributes:
+      label: Output
+      render: text

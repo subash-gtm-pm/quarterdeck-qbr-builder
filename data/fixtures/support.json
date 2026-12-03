@@ -1,0 +1,217 @@
+{
+  "synthetic": true,
+  "source": "support_api",
+  "disclaimer": "Synthetic ticket aggregates in the shape a Zendesk-style job would emit.",
+  "accounts": {
+    "vesper-freight": {
+      "2026Q1": {
+        "tickets_opened": 28,
+        "tickets_closed": 26,
+        "sla_met_count": 24,
+        "sla_eligible": 28,
+        "p1_incidents": 1,
+        "csat_sum": 67.2,
+        "csat_responses": 16,
+        "median_first_response_hours": 3.4,
+        "median_resolution_hours": 14.0
+      },
+      "2026Q2": {
+        "tickets_opened": 24,
+        "tickets_closed": 23,
+        "sla_met_count": 22,
+        "sla_eligible": 24,
+        "p1_incidents": 1,
+        "csat_sum": 66.0,
+        "csat_responses": 15,
+        "median_first_response_hours": 2.2,
+        "median_resolution_hours": 9.5
+      },
+      "2026Q3": {
+        "tickets_opened": 18,
+        "tickets_closed": 18,
+        "sla_met_count": 18,
+        "sla_eligible": 18,
+        "p1_incidents": 0,
+        "csat_sum": 84.6,
+        "csat_responses": 18,
+        "median_first_response_hours": 1.2,
+        "median_resolution_hours": 5.5
+      }
+    },
+    "marlow-health": {
+      "2026Q1": {
+        "tickets_opened": 29,
+        "tickets_closed": 28,
+        "sla_met_count": 27,
+        "sla_eligible": 29,
+        "p1_incidents": 0,
+        "csat_sum": 60.2,
+        "csat_responses": 14,
+        "median_first_response_hours": 2.8,
+        "median_resolution_hours": 12.0
+      },
+      "2026Q2": {
+        "tickets_opened": 30,
+        "tickets_closed": 29,
+        "sla_met_count": 28,
+        "sla_eligible": 30,
+        "p1_incidents": 1,
+        "csat_sum": 68.8,
+        "csat_responses": 16,
+        "median_first_response_hours": 2.4,
+        "median_resolution_hours": 11.5
+      },
+      "2026Q3": {
+        "tickets_opened": 30,
+        "tickets_closed": 30,
+        "sla_met_count": 30,
+        "sla_eligible": 30,
+        "p1_incidents": 0,
+        "csat_sum": 88.0,
+        "csat_responses": 20,
+        "median_first_response_hours": 2.1,
+        "median_resolution_hours": 11.0
+      }
+    },
+    "cinder-retail": {
+      "2026Q1": {
+        "tickets_opened": 44,
+        "tickets_closed": 40,
+        "sla_met_count": 40,
+        "sla_eligible": 44,
+        "p1_incidents": 1,
+        "csat_sum": 85.8,
+        "csat_responses": 22,
+        "median_first_response_hours": 6.0,
+        "median_resolution_hours": 30.0
+      },
+      "2026Q2": {
+        "tickets_opened": 52,
+        "tickets_closed": 48,
+        "sla_met_count": 48,
+        "sla_eligible": 52,
+        "p1_incidents": 1,
+        "csat_sum": 91.2,
+        "csat_responses": 24,
+        "median_first_response_hours": 7.2,
+        "median_resolution_hours": 38.0
+      },
+      "2026Q3": {
+        "tickets_opened": 64,
+        "tickets_closed": 51,
+        "sla_met_count": 54,
+        "sla_eligible": 64,
+        "p1_incidents": 3,
+        "csat_sum": 95.2,
+        "csat_responses": 28,
+        "median_first_response_hours": 8.5,
+        "median_resolution_hours": 46.0
+      }
+    },
+    "pellucid-payments": {
+      "2026Q1": {
+        "tickets_opened": 34,
+        "tickets_closed": 33,
+        "sla_met_count": 32,
+        "sla_eligible": 34,
+        "p1_incidents": 1,
+        "csat_sum": 79.2,
+        "csat_responses": 18,
+        "median_first_response_hours": 2.4,
+        "median_resolution_hours": 12.0
+      },
+      "2026Q2": {
+        "tickets_opened": 31,
+        "tickets_closed": 30,
+        "sla_met_count": 30,
+        "sla_eligible": 31,
+        "p1_incidents": 0,
+        "csat_sum": 90.0,
+        "csat_responses": 20,
+        "median_first_response_hours": 1.9,
+        "median_resolution_hours": 9.4
+      },
+      "2026Q3": {
+        "tickets_opened": 27,
+        "tickets_closed": 26,
+        "sla_met_count": 26,
+        "sla_eligible": 27,
+        "p1_incidents": 0,
+        "csat_sum": 101.2,
+        "csat_responses": 22,
+        "median_first_response_hours": 1.6,
+        "median_resolution_hours": 8.2
+      }
+    },
+    "hartwell-manufacturing": {
+      "2026Q1": {
+        "tickets_opened": 20,
+        "tickets_closed": 20,
+        "sla_met_count": 19,
+        "sla_eligible": 20,
+        "p1_incidents": 0,
+        "csat_sum": 52.8,
+        "csat_responses": 12,
+        "median_first_response_hours": 2.8,
+        "median_resolution_hours": 10.5
+      },
+      "2026Q2": {
+        "tickets_opened": 21,
+        "tickets_closed": 21,
+        "sla_met_count": 21,
+        "sla_eligible": 21,
+        "p1_incidents": 0,
+        "csat_sum": 63.0,
+        "csat_responses": 14,
+        "median_first_response_hours": 2.6,
+        "median_resolution_hours": 9.8
+      },
+      "2026Q3": {
+        "tickets_opened": 22,
+        "tickets_closed": 22,
+        "sla_met_count": 22,
+        "sla_eligible": 22,
+        "p1_incidents": 0,
+        "csat_sum": 72.0,
+        "csat_responses": 16,
+        "median_first_response_hours": 2.4,
+        "median_resolution_hours": 9.0
+      }
+    },
+    "lowcountry-grocers": {
+      "2026Q1": {
+        "tickets_opened": 12,
+        "tickets_closed": 10,
+        "sla_met_count": 10,
+        "sla_eligible": 12,
+        "p1_incidents": 1,
+        "csat_sum": 21.6,
+        "csat_responses": 6,
+        "median_first_response_hours": 10.0,
+        "median_resolution_hours": 48.0
+      },
+      "2026Q2": {
+        "tickets_opened": 15,
+        "tickets_closed": 12,
+        "sla_met_count": 12,
+        "sla_eligible": 15,
+        "p1_incidents": 1,
+        "csat_sum": 24.5,
+        "csat_responses": 7,
+        "median_first_response_hours": 12.0,
+        "median_resolution_hours": 60.0
+      },
+      "2026Q3": {
+        "tickets_opened": 19,
+        "tickets_closed": 14,
+        "sla_met_count": 14,
+        "sla_eligible": 19,
+        "p1_incidents": 2,
+        "csat_sum": 26.4,
+        "csat_responses": 8,
+        "median_first_response_hours": 14.0,
+        "median_resolution_hours": 72.0
+      }
+    }
+  }
+}

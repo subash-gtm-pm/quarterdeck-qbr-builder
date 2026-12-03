@@ -1,0 +1,90 @@
+{
+  "synthetic": true,
+  "disclaimer": "Synthetic fixture. These account names are fictional.",
+  "accounts": [
+    {
+      "account_id": "vesper-freight",
+      "name": "Vesper Freight",
+      "monogram": "VF",
+      "segment": "mid_market",
+      "industry": "Logistics",
+      "region": "Midwest",
+      "csm_name": "Priya Raman",
+      "csm_email": "priya.raman@bramble.example",
+      "buyer_role": "VP Operations",
+      "contract_start": "2024-04-01",
+      "renewal_date": "2027-03-31",
+      "accent": "1F4E5A"
+    },
+    {
+      "account_id": "marlow-health",
+      "name": "Marlow Health",
+      "monogram": "MH",
+      "segment": "mid_market",
+      "industry": "Healthcare",
+      "region": "Northeast",
+      "csm_name": "Andre Blake",
+      "csm_email": "andre.blake@bramble.example",
+      "buyer_role": "Director of Clinical Operations",
+      "contract_start": "2025-01-15",
+      "renewal_date": "2027-07-15",
+      "accent": null
+    },
+    {
+      "account_id": "cinder-retail",
+      "name": "Cinder Retail",
+      "monogram": "CR",
+      "segment": "mid_market",
+      "industry": "Retail",
+      "region": "Southwest",
+      "csm_name": "Lena Ortiz",
+      "csm_email": "lena.ortiz@bramble.example",
+      "buyer_role": "COO",
+      "contract_start": "2025-01-01",
+      "renewal_date": "2026-12-20",
+      "accent": null
+    },
+    {
+      "account_id": "pellucid-payments",
+      "name": "Pellucid Payments",
+      "monogram": "PP",
+      "segment": "enterprise",
+      "industry": "Financial services",
+      "region": "National",
+      "csm_name": "Jonah Adeyemi",
+      "csm_email": "jonah.adeyemi@bramble.example",
+      "buyer_role": "VP Customer Operations",
+      "contract_start": "2024-02-01",
+      "renewal_date": "2027-01-15",
+      "accent": null
+    },
+    {
+      "account_id": "hartwell-manufacturing",
+      "name": "Hartwell Manufacturing",
+      "monogram": "HM",
+      "segment": "enterprise",
+      "industry": "Manufacturing",
+      "region": "Great Lakes",
+      "csm_name": "Megan Cho",
+      "csm_email": "megan.cho@bramble.example",
+      "buyer_role": "VP Manufacturing",
+      "contract_start": "2024-11-01",
+      "renewal_date": "2027-04-30",
+      "accent": null
+    },
+    {
+      "account_id": "lowcountry-grocers",
+      "name": "Lowcountry Grocers",
+      "monogram": "LG",
+      "segment": "smb",
+      "industry": "Grocery",
+      "region": "Southeast",
+      "csm_name": "Andre Blake",
+      "csm_email": "andre.blake@bramble.example",
+      "buyer_role": "Owner",
+      "contract_start": "2026-01-15",
+      "renewal_date": "2027-09-01",
+      "accent": null
+    }
+  ]
+}
