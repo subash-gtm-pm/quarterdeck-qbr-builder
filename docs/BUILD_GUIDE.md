@@ -166,7 +166,7 @@ make ci
 docker compose build
 ```
 
-`make ci` is the check to trust. The badge in the README is a static label, not a live status from a hosting site, because this tree does not assume a particular GitHub URL.
+`make ci` is the check to trust. The README CI badge reads the GitHub Actions workflow at `subash-gtm-pm/quarterdeck-qbr-builder`.
 
 ## 14. What I would not add next
 

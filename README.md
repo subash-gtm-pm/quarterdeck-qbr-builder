@@ -1,8 +1,8 @@
 # Quarterdeck
 
+[![CI](https://github.com/subash-gtm-pm/quarterdeck-qbr-builder/actions/workflows/ci.yml/badge.svg)](https://github.com/subash-gtm-pm/quarterdeck-qbr-builder/actions/workflows/ci.yml)
 ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776AB)
 ![Ruff](https://img.shields.io/badge/lint-ruff-D7FF64)
-![pytest](https://img.shields.io/badge/tests-pytest-0A9EDC)
 ![License MIT](https://img.shields.io/badge/license-MIT-yellow)
 
 Quarterdeck builds a quarterly business review from the customer book so a customer success manager walks into the meeting as an advisor, not as the person who spent the week copying numbers into slides.
