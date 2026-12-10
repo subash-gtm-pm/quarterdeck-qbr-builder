@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import inspect
 from pathlib import Path
 
 from fastapi import FastAPI, HTTPException, Query
@@ -48,11 +49,26 @@ def _http_error(exc: QuarterdeckError) -> HTTPException:
     return HTTPException(status_code=status, detail=str(exc))
 
 
+def _app_kwargs() -> dict:
+    """Disable FastAPI's built-in OpenTelemetry when this release exposes it."""
+    if "telemetry" not in inspect.signature(FastAPI).parameters:
+        return {}
+    return {
+        "telemetry": {
+            "tracing": False,
+            "metrics": False,
+            "logs": False,
+            "operation_spans": False,
+        }
+    }
+
+
 def create_app() -> FastAPI:
     app = FastAPI(
         title="Quarterdeck",
         version=__version__,
         description="Build a quarterly business review from a metric ledger. The bundled book is synthetic.",
+        **_app_kwargs(),
     )
     app.add_middleware(
         CORSMiddleware,
