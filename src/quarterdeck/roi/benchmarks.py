@@ -8,7 +8,13 @@ KNOTS = (10, 25, 50, 75, 90)
 
 
 def percentile(value: float, curve: BenchmarkCurve) -> float:
-    """Return a 1–99 percentile. Exact knots stay on the knot."""
+    """Place a value on a five-knot curve.
+
+    The fixture only publishes p10, p25, p50, p75, and p90, so the rank is
+    linear between those knots rather than a fitted distribution. The ends
+    stay inside 1 and 99 so a slide never says 0th or 120th, which a CSM
+    would read as a broken chart. An exact knot returns that knot's percentile.
+    """
     points = [(curve.knots[knot], float(knot)) for knot in KNOTS]
     if value <= points[0][0]:
         floor = points[0][0]

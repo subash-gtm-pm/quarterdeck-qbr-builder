@@ -1,3 +1,9 @@
+"""Typed records shared by connectors, the ledger, and the deck.
+
+A MetricRecord is the only object allowed to become a number on a slide.
+The id is `{account}:{period}:{name}` so a formula can point at its inputs.
+"""
+
 from __future__ import annotations
 
 from datetime import date

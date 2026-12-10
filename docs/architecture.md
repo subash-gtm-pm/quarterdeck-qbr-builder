@@ -1,6 +1,6 @@
 # Architecture
 
-Quarterdeck is a single Python package with three front doors (CLI, FastAPI, Streamlit) and one engine.
+Quarterdeck is a single Python package with three front doors (CLI, FastAPI, Streamlit) and one engine. The README section "How it works" is the short version of this page. Why the pipeline is shaped this way is in `docs/decisions.md`.
 
 ## Flow
 

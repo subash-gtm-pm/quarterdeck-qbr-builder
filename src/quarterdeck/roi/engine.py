@@ -18,6 +18,8 @@ from quarterdeck.narrative.templates import build_narrative
 from quarterdeck.roi.benchmarks import percentile
 from quarterdeck.roi.rules import classify_health, evaluate_rules
 
+# Named on purpose. A bare 60 or 4 in a formula would show up on the
+# appendix as an untraceable digit. These constants are ledger records.
 POLICY = {
     "minutes_per_hour": 60.0,
     "quarters_per_year": 4.0,
@@ -358,6 +360,8 @@ def _add_qoq(ledger: MetricLedger, account_id: str, quarter: str, prior: str) ->
             formula=f"{name} - prior {name}",
             inputs=[current.metric_id, previous.metric_id],
         )
+        # A zero prior makes a relative change undefined. Skip it instead of
+        # writing an infinity the narrative might print.
         if previous.value != 0:
             _record(
                 ledger,

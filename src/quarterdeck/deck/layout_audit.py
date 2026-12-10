@@ -63,6 +63,8 @@ def audit_presentation(presentation: Presentation) -> list[str]:
             issues.append(f"Slide {index} has no text.")
         for left_index, (left_name, left_box) in enumerate(boxes):
             for right_name, right_box in boxes[left_index + 1 :]:
+                # A panel that holds its title is containment, not a collision.
+                # Flagging that would reject every cover. Only a partial overlap is a bug.
                 if _contains(left_box, right_box) or _contains(right_box, left_box):
                     continue
                 if _overlap(left_box, right_box):

@@ -143,6 +143,9 @@ def apply_polish(
     except Exception:
         package.narrative_mode = "polish_error_fallback"
         return package
+    # Subset of the template, then the ledger. A rewrite may drop a sentence.
+    # It may not introduce a figure, even one that happens to exist elsewhere
+    # in the ledger. Failure keeps the template so the deck still ships.
     novel = novel_numbers(candidate.prose(), original)
     ungrounded = ungrounded_numbers(candidate.prose(), package.ledger)
     if novel or ungrounded:

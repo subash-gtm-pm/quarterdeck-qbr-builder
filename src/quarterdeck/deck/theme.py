@@ -1,3 +1,5 @@
+"""Brand colors for the deck. An account accent replaces copper so one book can carry two looks."""
+
 from __future__ import annotations
 
 from dataclasses import dataclass, replace

@@ -59,6 +59,13 @@ def _ids(ledger: MetricLedger, period: str, *names: str) -> list[str]:
 
 
 def classify_health(ledger: MetricLedger, quarter: str, prior: str | None) -> tuple[int, Health]:
+    """Label the account for the cover slide.
+
+    The score is a conversation label, not a probability. Expanding starts at 5
+    so one strong chart cannot hide a weak renewal. Steady starts at 2 so a
+    flat, healthy account is not marked at-risk. A single P1 still costs a
+    point: urgent incidents dominate the meeting even when the count is small.
+    """
     score = 0
     adoption = ledger.value("adoption_rate", quarter)
     roi = ledger.value("roi_multiple", quarter)
@@ -421,5 +428,6 @@ def _recommendations(
                 evidence=_ids(ledger, quarter, "roi_multiple", "adoption_rate"),
             )
         )
-    # The deck has room for four asks. Keep the diagnosis list complete.
+    # Four asks fit the recommendations slide. Later rules still appear as
+    # risks or opportunities; they are not dropped from the diagnosis.
     return planned[:4]

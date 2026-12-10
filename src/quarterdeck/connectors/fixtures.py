@@ -1,3 +1,10 @@
+"""Load the hand-authored synthetic book.
+
+These JSON files are the data. Nothing here is sampled or simulated at runtime.
+The loader rejects a file that is not marked synthetic, and it rejects counts
+that exceed capacity, because the ROI formulas divide by seats and eligible tickets.
+"""
+
 from __future__ import annotations
 
 import json

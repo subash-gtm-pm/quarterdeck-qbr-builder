@@ -1,3 +1,9 @@
+"""Pure maps from Salesforce, HubSpot, and a Zendesk-style aggregate into native records.
+
+The demo does not call those APIs. Tests pass sample payloads through these functions
+so a live sync job has a checked field mapping.
+"""
+
 from __future__ import annotations
 
 from dataclasses import dataclass

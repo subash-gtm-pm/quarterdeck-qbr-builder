@@ -1,3 +1,5 @@
+"""Environment settings. Empty defaults keep `make demo` offline with no .env file."""
+
 from __future__ import annotations
 
 from pathlib import Path

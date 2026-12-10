@@ -1,3 +1,8 @@
+"""Live HTTP adapters. One GET, no retry: a timeout should fail the deck, not stall the CSM.
+
+The demo never constructs these. Tests pass an httpx.MockTransport.
+"""
+
 from __future__ import annotations
 
 import httpx

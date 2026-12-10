@@ -166,7 +166,7 @@ make ci
 docker compose build
 ```
 
-`make ci` is the check to trust. The README CI badge reads the GitHub Actions workflow at `subash-gtm-pm/quarterdeck-qbr-builder`.
+`make ci` is the check to trust. The README CI badge reads the GitHub Actions workflow on `subash-gtm-pm/quarterdeck-qbr-builder`.
 
 ## 14. What I would not add next
 

@@ -1,6 +1,6 @@
 # Data dictionary
 
-Every fixture file sets `synthetic: true`. Emails use the `.example` domain. Dates are ISO. Rates that are shares of a whole are stored as fractions from 0 to 1, and displayed as percents.
+The files in `data/fixtures/` are hand-written. There is no generator script. Each file sets `synthetic: true`. Emails use the `.example` domain. Dates are ISO. Rates that are shares of a whole are stored as fractions from 0 to 1, and displayed as percents. See the README section "Data" for what is realistic and what is simplified. Design notes are in `docs/decisions.md`.
 
 The review calendar lives in `data/fixtures/manifest.json`.
 

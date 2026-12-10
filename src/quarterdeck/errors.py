@@ -1,3 +1,6 @@
+"""Expected failures. Callers map these to CLI exit codes and HTTP status, not tracebacks."""
+
+
 class QuarterdeckError(Exception):
     """Base error for expected failures."""
 

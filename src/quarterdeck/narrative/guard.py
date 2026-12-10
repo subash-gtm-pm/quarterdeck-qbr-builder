@@ -1,4 +1,9 @@
-"""Reject any numeric token that a metric's canonical format does not produce."""
+"""Reject any numeric token that a metric's canonical format does not produce.
+
+Dates, quarter labels, years, and the incident class P1 are stripped first.
+Those digits are names, not measurements. Matching the formatted string,
+not the raw float, keeps 2.77x and 2.765 from drifting apart.
+"""
 
 from __future__ import annotations
 

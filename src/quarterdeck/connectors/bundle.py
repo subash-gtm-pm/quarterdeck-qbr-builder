@@ -1,3 +1,5 @@
+"""Choose fixture or live connectors. Benchmarks stay on the synthetic curves either way."""
+
 from __future__ import annotations
 
 from dataclasses import dataclass
